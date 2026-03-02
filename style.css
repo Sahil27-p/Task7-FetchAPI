@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#userContainer {
+    margin-top: 20px;
+}
+
+.userCard {
+    border: 1px solid gray;
+    margin: 10px;
+    padding: 10px;
+}
